@@ -1,0 +1,1 @@
+from Chess_Core.Pieces import *
