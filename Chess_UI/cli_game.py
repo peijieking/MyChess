@@ -1,6 +1,9 @@
 # coding:utf-8
-from MyChess.Chess_Core import Chessboard
-from MyChess.Chess_Core import Chessman
+import sys
+import os.path
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from Chess_Core import Chessboard
+from Chess_Core import Chessman
 
 
 def print_chessman_name(chessman):
