@@ -1,8 +1,10 @@
 # coding:utf-8
 import sys
+import os.path
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..'))
+sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 import pygame
 import random
-import os.path
 from MyChess.Chess_Core import Chessboard
 from MyChess.Chess_Core import Point
 from MyChess.Chess_Core import Chessman
